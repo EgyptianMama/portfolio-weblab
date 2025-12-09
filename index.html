@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yasharth Tripathi | Full-Stack Developer Portfolio</title>
+    <meta name="description" content="Yasharth Tripathi - Motivated Computer Science student specializing in MERN stack and Java development. Building efficient frontend interfaces and scalable backend systems." />
+    <meta name="author" content="Yasharth Tripathi" />
+    <meta name="keywords" content="Full-Stack Developer, MERN Stack, React, Node.js, Java, Web Developer, Portfolio, Bengaluru" />
+
+    <meta property="og:title" content="Yasharth Tripathi | Full-Stack Developer" />
+    <meta property="og:description" content="Motivated CS student specializing in MERN stack development. Building efficient frontend interfaces and scalable backend systems." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yasharth Tripathi | Full-Stack Developer" />
+    <meta name="twitter:description" content="Motivated CS student specializing in MERN stack development." />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <link rel="canonical" href="https://yasharth.dev" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav id="navigation" class="nav">
+      <div class="container">
+        <div class="nav-inner" id="navInner">
+          <a href="#home" class="nav-logo">Yasharth</a>
+          
+          <!-- Desktop Navigation -->
+          <div class="nav-links-desktop">
+            <a href="#home" class="nav-link" data-section="home">Home</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+          </div>
+
+          <!-- LinkedIn & Mobile Menu -->
+          <div class="nav-right">
+            <a href="https://www.linkedin.com/in/yasharth-tripathi-22405b290/" target="_blank" rel="noopener noreferrer" class="nav-linkedin">
+              <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span class="nav-linkedin-text">LinkedIn</span>
+            </a>
+
+            <button class="nav-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+              <svg class="icon menu-icon" id="menuIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+              <svg class="icon close-icon" id="closeIcon" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="nav-mobile-menu" id="mobileMenu">
+          <a href="#home" class="nav-link-mobile" data-section="home">Home</a>
+          <a href="#about" class="nav-link-mobile" data-section="about">About</a>
+          <a href="#skills" class="nav-link-mobile" data-section="skills">Skills</a>
+          <a href="#projects" class="nav-link-mobile" data-section="projects">Projects</a>
+          <a href="#contact" class="nav-link-mobile" data-section="contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero-section">
+        <div class="container">
+          <div class="container-card">
+            <div class="hero-grid">
+              <!-- Left Content -->
+              <div class="hero-content animate-fade-up">
+                <p class="hero-subtitle">Yasharth Tripathi</p>
+                <h1 class="hero-title">
+                  I'm a Full-Stack<br>
+                  <span class="gradient-text">Developer</span>
+                </h1>
+                <p class="hero-description">
+                  Motivated 3rd-year Computer Science engineering student seeking opportunities 
+                  to apply strong Java and MERN stack development skills. Eager to contribute 
+                  to real-world projects by building efficient frontend interfaces and scalable 
+                  backend systems.
+                </p>
+                <div class="hero-buttons">
+                  <button class="btn btn-hero" id="scrollToContact">Available for Hire</button>
+                  <button class="btn btn-outline btn-xl" id="scrollToProjects">View Projects</button>
+                </div>
+              </div>
+
+              <!-- Right Content - Profile Image & Badges -->
+              <div class="hero-image-container">
+                <div class="hero-image-wrapper">
+                  <!-- Profile Image Container -->
+                  <div class="hero-profile-image animate-scale-in">
+                    <div class="hero-profile-placeholder">
+                      <svg class="icon-large" xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                        <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        <path d="M8 12h.01M12 12h.01M16 12h.01"></path>
+                      </svg>
+                      <p>Profile Image</p>
+                    </div>
+                  </div>
+
+                  <!-- Floating Skill Badges -->
+                  <div class="skill-badge skill-badge-1 animate-float">
+                    <div class="skill-badge-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="skill-badge-title">MERN Stack</p>
+                      <p class="skill-badge-subtitle">Full-Stack Dev</p>
+                    </div>
+                  </div>
+
+                  <div class="skill-badge skill-badge-2 animate-float-delayed">
+                    <div class="skill-badge-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="skill-badge-title">React.js</p>
+                      <p class="skill-badge-subtitle">Frontend Expert</p>
+                    </div>
+                  </div>
+
+                  <div class="skill-badge skill-badge-3 animate-float-delayed-2">
+                    <div class="skill-badge-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                        <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                        <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="skill-badge-title">Node.js</p>
+                      <p class="skill-badge-subtitle">Backend Dev</p>
+                    </div>
+                  </div>
+
+                  <!-- Decorative Wave -->
+                  <div class="hero-wave">
+                    <svg viewBox="0 0 100 100" class="wave-svg">
+                      <path d="M10 50 Q 25 30, 40 50 T 70 50 T 100 50" fill="none" stroke="currentColor" stroke-width="2"></path>
+                      <path d="M10 60 Q 25 40, 40 60 T 70 60 T 100 60" fill="none" stroke="currentColor" stroke-width="2"></path>
+                      <path d="M10 70 Q 25 50, 40 70 T 70 70 T 100 70" fill="none" stroke="currentColor" stroke-width="2"></path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="hero-scroll animate-bounce">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="container-card">
+            <div class="about-grid">
+              <!-- About Content -->
+              <div>
+                <h2 class="section-title">About Me</h2>
+                <p class="text-muted">
+                  I'm a passionate Computer Science Engineering student at JSS Academy of Technical 
+                  Education Bengaluru. My focus is on building efficient frontend interfaces and 
+                  scalable backend systems using the MERN stack and Java.
+                </p>
+                <p class="text-muted">
+                  Looking to grow as a full-stack developer while adding value to a dynamic 
+                  engineering team. I love solving complex problems and creating tools that 
+                  make a real impact.
+                </p>
+
+                <!-- Education Card -->
+                <div class="education-card">
+                  <div class="education-content">
+                    <div class="education-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <h3 class="education-title">Bachelor in Computer Science Engineering</h3>
+                      <p class="education-school">JSS Academy of Technical Education Bengaluru</p>
+                      <div class="education-date">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                          <line x1="16" y1="2" x2="16" y2="6"></line>
+                          <line x1="8" y1="2" x2="8" y2="6"></line>
+                          <line x1="3" y1="10" x2="21" y2="10"></line>
+                        </svg>
+                        <span>Expected 2027</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Contact Info -->
+              <div>
+                <h3 class="contact-info-title">Get In Touch</h3>
+                <div class="contact-info-list">
+                  <div class="contact-info-item">
+                    <div class="contact-info-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="contact-info-label">Email</p>
+                      <a href="mailto:tripathi.yasharth237@gmail.com" class="contact-info-value">tripathi.yasharth237@gmail.com</a>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item">
+                    <div class="contact-info-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="contact-info-label">Phone</p>
+                      <a href="tel:+917521971765" class="contact-info-value">+91 7521971765</a>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item">
+                    <div class="contact-info-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="contact-info-label">Location</p>
+                      <p class="contact-info-value">Bengaluru, Karnataka</p>
+                    </div>
+                  </div>
+
+                  <div class="contact-info-item">
+                    <div class="contact-info-icon">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                      </svg>
+                    </div>
+                    <div>
+                      <p class="contact-info-label">LinkedIn</p>
+                      <a href="https://www.linkedin.com/in/yasharth-tripathi-22405b290/" target="_blank" rel="noopener noreferrer" class="contact-info-value">yasharth-tripathi</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="container-card">
+            <h2 class="section-title section-title-center">Skills & Technologies</h2>
+
+            <div class="skills-grid">
+              <div class="skill-category skill-category-1">
+                <div class="skill-category-header">
+                  <div class="skill-category-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="16 18 22 12 16 6"></polyline>
+                      <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                  </div>
+                  <h3 class="skill-category-title">Languages</h3>
+                </div>
+                <div class="skill-tags">
+                  <span class="skill-tag">C</span>
+                  <span class="skill-tag">C++</span>
+                  <span class="skill-tag">Java</span>
+                  <span class="skill-tag">JavaScript</span>
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">HTML</span>
+                  <span class="skill-tag">CSS</span>
+                </div>
+              </div>
+
+              <div class="skill-category skill-category-2">
+                <div class="skill-category-header">
+                  <div class="skill-category-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                  </div>
+                  <h3 class="skill-category-title">Web Technologies</h3>
+                </div>
+                <div class="skill-tags">
+                  <span class="skill-tag">React.js</span>
+                  <span class="skill-tag">Node.js</span>
+                  <span class="skill-tag">Express.js</span>
+                  <span class="skill-tag">REST API</span>
+                  <span class="skill-tag">Spring</span>
+                  <span class="skill-tag">Spring AI</span>
+                  <span class="skill-tag">Springboot</span>
+                </div>
+              </div>
+
+              <div class="skill-category skill-category-3">
+                <div class="skill-category-header">
+                  <div class="skill-category-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M17.5 19H9a7 7 0 0 1-7-7V7a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v1"></path>
+                      <path d="M21.5 13.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"></path>
+                      <path d="M22 22l-3-3"></path>
+                    </svg>
+                  </div>
+                  <h3 class="skill-category-title">Cloud & Tools</h3>
+                </div>
+                <div class="skill-tags">
+                  <span class="skill-tag">Socket.io</span>
+                  <span class="skill-tag">Git</span>
+                  <span class="skill-tag">Firebase</span>
+                  <span class="skill-tag">Arduino</span>
+                </div>
+              </div>
+
+              <div class="skill-category skill-category-4">
+                <div class="skill-category-header">
+                  <div class="skill-category-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                    </svg>
+                  </div>
+                  <h3 class="skill-category-title">Database</h3>
+                </div>
+                <div class="skill-tags">
+                  <span class="skill-tag">SQL</span>
+                  <span class="skill-tag">MongoDB</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="container-card">
+            <h2 class="section-title section-title-center">Featured Projects</h2>
+            <p class="section-subtitle">
+              A selection of projects that showcase my skills in building scalable, user-focused applications.
+            </p>
+
+            <div class="projects-list">
+              <div class="project-card project-featured">
+                <span class="project-badge">Featured</span>
+                <h3 class="project-title">Hiring Search Tool</h3>
+                <p class="project-description">
+                  Built a tool to search for Hiring Managers and Recruiters using ReactJS, NodeJS, and Firebase. Features boolean queries and delivers search results even better than LinkedIn!
+                </p>
+                <div class="project-tech">
+                  <span class="project-tech-tag">ReactJS</span>
+                  <span class="project-tech-tag">NodeJS</span>
+                  <span class="project-tech-tag">Firebase</span>
+                </div>
+              </div>
+
+              <div class="project-card">
+                <div class="project-badge-custom">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  </svg>
+                  <span>SIH 2025</span>
+                </div>
+                <h3 class="project-title">Suraksha</h3>
+                <p class="project-description">
+                  MERN-based disaster preparedness and readiness platform designed to provide real-time alerts, resource information, and safety workflows. Selected for Smart India Hackathon (Internal Round, 2025).
+                </p>
+                <div class="project-tech">
+                  <span class="project-tech-tag">MongoDB</span>
+                  <span class="project-tech-tag">Express.js</span>
+                  <span class="project-tech-tag">React.js</span>
+                  <span class="project-tech-tag">Node.js</span>
+                </div>
+              </div>
+
+              <div class="project-card">
+                <div class="project-badge-custom">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                    <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                    <path d="M8 12h.01M12 12h.01M16 12h.01"></path>
+                  </svg>
+                  <span>2nd Place</span>
+                </div>
+                <h3 class="project-title">AIKYAM IoT Solution</h3>
+                <p class="project-description">
+                  MERN-based IoT solution integrating hardware sensors and Arduino to measure and display real-time local AQI data for improved community air-quality awareness. Runner Up at AIKYAM 2025.
+                </p>
+                <div class="project-tech">
+                  <span class="project-tech-tag">MERN Stack</span>
+                  <span class="project-tech-tag">Arduino</span>
+                  <span class="project-tech-tag">IoT Sensors</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Achievements Section -->
+      <section class="section">
+        <div class="container">
+          <div class="container-card">
+            <div class="achievements-header">
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+              <h2 class="section-title mb-0">Achievements</h2>
+            </div>
+
+            <div class="achievements-grid">
+              <div class="achievement-card achievement-1">
+                <div class="achievement-content">
+                  <div class="achievement-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                      <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                      <path d="M4 22h16"></path>
+                      <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                      <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                      <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="achievement-title">Runner Up – AIKYAM (2025)</h3>
+                    <p class="achievement-description">
+                      Awarded 2nd place for developing a MERN-based IoT solution integrating hardware sensors and Arduino to measure and display real-time local AQI data for improved community air-quality awareness.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="achievement-card achievement-2">
+                <div class="achievement-content">
+                  <div class="achievement-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="8" r="7"></circle>
+                      <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="achievement-title">Smart India Hackathon Selection</h3>
+                    <p class="achievement-description">
+                      Recognized for developing Suraksha – a MERN-based disaster preparedness and readiness platform designed to provide real-time alerts, resource information, and safety workflows. Earned selection in the internal round of SIH 2025.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="container-card">
+            <h2 class="section-title section-title-center">Let's Work Together</h2>
+            <p class="section-subtitle">
+              Have a project in mind or want to discuss opportunities? I'd love to hear from you.
+            </p>
+
+            <div class="contact-grid">
+              <!-- Contact Form -->
+              <div>
+                <form id="contactForm" class="contact-form">
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="name" class="form-label">Name</label>
+                      <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                      <label for="email" class="form-label">Email</label>
+                      <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="subject" class="form-label">Subject</label>
+                    <input type="text" id="subject" name="subject" class="form-input" placeholder="What's this about?" required>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+                  </div>
+
+                  <button type="submit" class="btn btn-hero" id="submitBtn">
+                    <span id="submitText">Send Message</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="22" y1="2" x2="11" y2="13"></line>
+                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                  </button>
+                </form>
+              </div>
+
+              <!-- Contact Info -->
+              <div class="contact-info-section">
+                <div class="contact-info-card">
+                  <h3 class="contact-info-title">Contact Information</h3>
+
+                  <div class="contact-info-list-vertical">
+                    <div class="contact-info-item-vertical">
+                      <div class="contact-info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                          <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                      </div>
+                      <div>
+                        <p class="contact-info-label">Email</p>
+                        <a href="mailto:tripathi.yasharth237@gmail.com" class="contact-info-value">tripathi.yasharth237@gmail.com</a>
+                      </div>
+                    </div>
+
+                    <div class="contact-info-item-vertical">
+                      <div class="contact-info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                      </div>
+                      <div>
+                        <p class="contact-info-label">Phone</p>
+                        <a href="tel:+917521971765" class="contact-info-value">+91 7521971765</a>
+                      </div>
+                    </div>
+
+                    <div class="contact-info-item-vertical">
+                      <div class="contact-info-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                          <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                      </div>
+                      <div>
+                        <p class="contact-info-label">Location</p>
+                        <p class="contact-info-value">Bengaluru, Karnataka</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="contact-social">
+                    <p class="contact-social-label">Connect with me</p>
+                    <div class="contact-social-links">
+                      <a href="https://www.linkedin.com/in/yasharth-tripathi-22405b290/" target="_blank" rel="noopener noreferrer" class="contact-social-link" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                          <rect x="2" y="9" width="4" height="12"></rect>
+                          <circle cx="4" cy="4" r="2"></circle>
+                        </svg>
+                      </a>
+                      <a href="#" class="contact-social-link" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                        </svg>
+                      </a>
+                      <a href="mailto:tripathi.yasharth237@gmail.com" class="contact-social-link" aria-label="Email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                          <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-card">
+          <p class="footer-text">
+            Made with 
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="footer-heart">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            by Yasharth Tripathi
+          </p>
+
+          <p class="footer-text">
+            © <span id="currentYear"></span> All rights reserved.
+          </p>
+
+          <button class="btn btn-outline btn-icon" id="scrollToTop" aria-label="Back to top">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="19" x2="12" y2="5"></line>
+              <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+      <div class="toast-content">
+        <h4 class="toast-title"></h4>
+        <p class="toast-description"></p>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
